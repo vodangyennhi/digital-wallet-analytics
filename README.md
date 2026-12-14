@@ -72,6 +72,8 @@ Raw and cleaned datasets are not redistributed in this repository.
 
 [View Full Dashboard (PDF)](05_dashboard/digital_wallet_dashboard.pdf)
 
+[View Interactive Dashboard](https://datastudio.google.com/reporting/e3db260b-b794-4bc8-928b-25b29b67c2c9)
+
 The dashboard consists of four analytical pages:
 
 ### Page 01 – Transaction & Payment Overview
