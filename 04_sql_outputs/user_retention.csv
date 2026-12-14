@@ -1,0 +1,2 @@
+successful_transacting_users,successful_transactions,one_time_users,repeat_users,repeat_user_rate_pct,avg_days_to_second_transaction,eligible_users_7d,retained_users_7d,repeat_rate_7d_pct,eligible_users_30d,retained_users_30d,repeat_rate_30d_pct
+3783,4755,2948,835,22.07,120.44,3717,27,0.73,3513,118,3.36

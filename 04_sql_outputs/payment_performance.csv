@@ -1,0 +1,6 @@
+payment_method,total_transactions,successful_transactions,failed_transactions,pending_transactions,total_payment_volume,success_rate_pct,failure_rate_pct,tpv_share_pct,failure_contribution_pct,success_rank,tpv_rank
+Debit Card,1022,988,25,9,4983628.87,96.67,2.45,21.15,17.12,1,1
+Bank Transfer,1045,998,29,18,4980023.06,95.50,2.78,21.14,19.86,2,2
+UPI,999,950,25,24,4653826.06,95.10,2.50,19.75,17.12,3,3
+Wallet Balance,942,886,32,24,4372873.88,94.06,3.40,18.56,21.92,4,5
+Credit Card,992,933,35,24,4568667.05,94.05,3.53,19.39,23.97,5,4

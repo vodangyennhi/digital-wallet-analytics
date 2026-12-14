@@ -1,0 +1,6 @@
+customer_segment,total_users,total_successful_transactions,total_payment_volume,avg_recency_days,avg_transactions_per_user,avg_payment_volume_per_user,user_share_pct,tpv_share_pct,tpv_rank
+Older One-time Users,2683,2683,13218606.35,196.84,1.00,4926.80,70.92,56.11,1
+At-Risk Repeat Users,438,927,4539067.06,179.00,2.12,10363.17,11.58,19.27,2
+High-Value Active Repeat Users,307,698,3963194.83,41.53,2.27,12909.43,8.12,16.82,3
+Recent One-time Users,265,265,1422569.70,15.20,1.00,5368.19,7.01,6.04,4
+Other Active Repeat Users,90,182,415580.98,41.56,2.02,4617.57,2.38,1.76,5

@@ -1,0 +1,2 @@
+total_transactions,unique_transaction_ids,distinct_users,successful_transactions,failed_transactions,pending_transactions,total_payment_volume,total_transaction_fees,total_cashback,total_categories,total_payment_methods,successful_users,one_time_users,repeat_users,payment_success_rate_pct,repeat_user_rate_pct,validation_status
+5000,5000,3932,4755,146,99,23559018.92,119920.69,241451.82,20,5,3783,2948,835,95.10,22.07,PASS
